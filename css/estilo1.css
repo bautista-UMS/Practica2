@@ -1,0 +1,141 @@
+body{
+    background-color: dimgray;
+}
+.padre{
+    background-color: white;
+    padding: 5px;
+    margin: 5px;
+}
+.header {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    position: relative;
+    background-color: black;
+    margin: 5px;
+}
+.logo {
+    position: absolute;
+    left: 10px;
+    width: 70px;
+    height: 70px;
+    background-color: white;
+    font-size: 20px;
+}
+.logo1316{
+    width: 70px;
+    height: 70px;
+}
+.nombre {
+    color: white;
+    font-size: 70px;
+    font-family: Arial;
+    text-align: center;
+}
+nav{
+    width: 99.5%;
+    height: 70px;
+    background-color: black;    
+    margin: 5px;
+}
+.cajas{
+    width: 100%;
+}
+.caja{
+    background-color: white;
+    width: 200px;
+    height: 35px;
+    border: 5px;
+    background-color: aqua;
+    border-style: inset;
+    border-radius: 10px;
+    text-align: center;
+    margin: 5px;
+    font-size: 20px;
+}
+.section1{
+    background-color: lightgrey;
+    margin: 5px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 10px;
+    padding-right: 10px;
+    
+    display: flex;          
+    align-items: center;     
+    justify-content: space-around;
+    padding: 20px;
+}
+footer{
+    background-color: darkgrey;
+    margin: 5px;
+    padding: 5px;
+    width: 99%;
+    height: 50px;
+    text-align: center;
+}
+.rr {
+    width: 350px;  
+    border-radius: 10px;
+}
+
+.descripcion {
+    width: 50%;
+    font-size: 30px;
+}
+section{
+    background-color: lightgrey;
+    margin: 5px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.img1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.img1 img {
+    width: 20%;
+    border-radius: 10px;
+}
+
+.img1 p {
+    margin-top: 8px;
+    font-size: 16px;
+}
+.formulario {
+    width: 250px;
+    border: 1px solid black;
+    padding: 10px;
+    margin: 20px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+}
+
+.formulario input[type="submit"] {
+    margin-top: 10px;
+}
+ul {
+    list-style: none;
+}
+
+li {
+    margin: 10px 0;
+}
+
+a {
+    text-decoration: none;
+    color: blue;
+}
+
+a:hover {
+    text-decoration: underline;
+}
